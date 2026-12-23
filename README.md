@@ -4,7 +4,7 @@
 
 <p>Full-stack developer (TypeScript, React, Next.js, Python) who ships web apps and practical AI systems end to end. CS student at FAST-NUCES Lahore, open to <b>part-time, contract and remote roles</b>.</p>
 
-- 🚀 Building **[Raabta AI](https://raabtaai.com)**: a WhatsApp AI agent for Pakistani businesses. It answers from the business's own documents (RAG), understands Roman Urdu and English, transcribes voice notes, takes orders and bookings, and hands off to a human when unsure. Built solo; closed source, live with invite-only sign-in → [overview](https://github.com/webdevkaleem/raabta-ai)
+- 🚀 Building **[Raabta AI](https://raabtaai.com)**: a WhatsApp AI agent for Pakistani businesses. It answers from the business's own documents (RAG), understands Roman Urdu and English, transcribes voice notes, takes orders and bookings, confirms cash-on-delivery orders, syncs with WooCommerce, and hands off to a human when unsure. Built solo; closed source, live and open to everyone → [overview](https://github.com/webdevkaleem/raabta-ai)
 
 - 🧩 **[UploadthingUI](https://github.com/webdevkaleem/uploadthingui)**: accessible file-upload components for Next.js, distributed through the shadcn registry (480+ installs)
 
